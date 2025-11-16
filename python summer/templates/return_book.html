@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h3>Return Book</h3><p>Book: {{issue.book.title}}</p><p>Student: {{issue.student.name}}</p><p>Due date: {{issue.due_date}}</p><p>Fine per day: ₹{{fine_per_day}}</p><form method='post'><button class='btn btn-success'>Confirm Return</button></form>{% endblock %}

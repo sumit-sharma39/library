@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h3>Students</h3><table class='table'><thead><tr><th>Name</th><th>Student ID</th><th>Email</th></tr></thead><tbody>{% for s in students %}<tr><td>{{s.name}}</td><td>{{s.student_id}}</td><td>{{s.email}}</td></tr>{% endfor %}</tbody></table>{% endblock %}
